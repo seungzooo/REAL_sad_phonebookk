@@ -1,0 +1,24 @@
+# 환경변수 — 절대 커밋 금지
+.env
+.env.local
+.env*.local
+
+# Next.js 빌드 산출물
+.next/
+out/
+*.tsbuildinfo
+
+# 의존성
+node_modules/
+
+# 배포
+.vercel
+
+# 로그
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
